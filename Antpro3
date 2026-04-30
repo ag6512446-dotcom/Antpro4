@@ -1,0 +1,188 @@
+index.html<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Anthony Gabriel | Portfolio</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Segoe UI', Arial, sans-serif;
+      background: #020617;
+      color: #e2e8f0;
+      line-height: 1.6;
+    }
+
+    header {
+      text-align: center;
+      padding: 90px 20px;
+      background: radial-gradient(circle at top, #1e293b, #020617);
+    }
+
+    header h1 {
+      font-size: 3rem;
+      margin-bottom: 10px;
+    }
+
+    header p {
+      color: #94a3b8;
+      font-size: 1.2rem;
+    }
+
+    nav {
+      display: flex;
+      justify-content: center;
+      gap: 25px;
+      padding: 15px;
+      background: #0f172a;
+      position: sticky;
+      top: 0;
+    }
+
+    nav a {
+      color: #94a3b8;
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    nav a:hover {
+      color: #38bdf8;
+    }
+
+    section {
+      max-width: 900px;
+      margin: auto;
+      padding: 40px 20px;
+    }
+
+    h2 {
+      border-left: 4px solid #38bdf8;
+      padding-left: 10px;
+      margin-bottom: 20px;
+    }
+
+    .card {
+      background: #0f172a;
+      padding: 20px;
+      border-radius: 12px;
+      margin-bottom: 20px;
+      border: 1px solid transparent;
+      transition: 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+      border: 1px solid #38bdf8;
+    }
+
+    ul {
+      padding-left: 20px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 30px;
+      color: #64748b;
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1>Anthony Gabriel</h1>
+  <p>Future Electrician • Student • Leader in Progress</p>
+</header>
+
+<nav>
+  <a href="#about">About</a>
+  <a href="#education">Education</a>
+  <a href="#skills">Skills</a>
+  <a href="#experience">Experience</a>
+  <a href="#goals">Goals</a>
+</nav>
+
+<section id="about">
+  <h2>About Me</h2>
+  <div class="card">
+    <p>
+      My name is Anthony Gabriel. I am 18 years old and live in Silver Spring, Maryland.
+      I attend Springbrook High School and will graduate on June 11, 2026.
+      I am focused on building a strong future through discipline, hands-on skills,
+      and long-term career development.
+    </p>
+  </div>
+</section>
+
+<section id="education">
+  <h2>Education</h2>
+  <div class="card">
+    <p><strong>Springbrook High School</strong></p>
+    <p>Expected Graduation: June 2026</p>
+    <br>
+    <p><strong>College Acceptances:</strong></p>
+    <ul>
+      <li>Montgomery College</li>
+      <li>University of the District of Columbia (UDC)</li>
+    </ul>
+  </div>
+</section>
+
+<section id="skills">
+  <h2>Skills</h2>
+  <div class="card">
+    <ul>
+      <li>Bilingual (English & Spanish)</li>
+      <li>Communication</li>
+      <li>Public Speaking</li>
+      <li>Project Management</li>
+    </ul>
+  </div>
+</section>
+
+<section id="experience">
+  <h2>Experience</h2>
+  <div class="card">
+    <p><strong>Front of House Attendant – Chick-fil-A</strong></p>
+    <p>
+      Provided customer service in a fast-paced environment,
+      handled orders, maintained cleanliness, and ensured a positive customer experience.
+    </p>
+  </div>
+</section>
+
+<section>
+  <h2>Activities</h2>
+  <div class="card">
+    <ul>
+      <li>Soccer</li>
+      <li>Track and Field</li>
+      <li>Reading</li>
+      <li>Church Food Bank Volunteer</li>
+      <li>Babysitting</li>
+    </ul>
+  </div>
+</section>
+
+<section id="goals">
+  <h2>Future Goals</h2>
+  <div class="card">
+    <p>
+      My goal is to become a journeyman electrician and eventually own my own electrical company.
+      I am committed to gaining hands-on experience, mastering the trade, and building a successful business.
+    </p>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 Anthony Gabriel</p>
+</footer>
+
+</body>
+</html>
